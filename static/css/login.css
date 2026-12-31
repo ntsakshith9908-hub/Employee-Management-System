@@ -80,3 +80,49 @@
     font-weight: 600;
     text-decoration: none;
 }
+
+.forgot-password-link {
+    text-align: right;
+    margin-top: 15px;
+}
+
+.forgot-password-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.forgot-password-link a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+
+/* Forgot Password Page */
+
+.forgot-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.back-login {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.back-login a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-login a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}

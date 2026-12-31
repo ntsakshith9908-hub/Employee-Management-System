@@ -2,7 +2,6 @@
 /* Google Font */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-
 html, body {
     min-height: 100%;
 }
@@ -50,25 +49,46 @@ header {
     margin-right: 8px;
 }
 
-nav {
-    display: flex;
-    gap: 30px;
+/* Bootstrap Navbar */
+header .navbar {
+    width: 100%;
+    padding: 12px 0;
 }
 
-nav a {
-    text-decoration: none;
+header .navbar-brand {
+    color: #172554;
+    font-weight: 800;
+    font-size: 21px;
+}
+
+header .navbar-brand i {
+    color: #2563eb;
+    margin-right: 8px;
+}
+
+header .navbar-nav {
+    gap: 15px;
+}
+
+header .nav-link {
     color: #475569;
     font-size: 14px;
     font-weight: 600;
     transition: 0.3s;
 }
 
-nav a:hover {
+header .nav-link:hover {
     color: #2563eb;
 }
 
-nav a i {
-    margin-right: 5px;
+header .navbar-toggler {
+    border: 1px solid #cbd5e1;
+    padding: 7px 10px;
+    box-shadow: none;
+}
+
+header .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
 /* Hero Section */
@@ -117,7 +137,6 @@ nav a i {
     margin-bottom: 30px;
 }
 
-
 /* Buttons */
 .buttons {
     display: flex;
@@ -161,7 +180,6 @@ nav a i {
     border-color: #1d4ed8;
     transform: translateY(-2px);
 }
-
 
 /* Hero Illustration */
 .hero-image {
@@ -223,7 +241,7 @@ nav a i {
     color: #2563eb;
 }
 
-/* About Section */
+/* Homepage About Section */
 .about-section {
     padding: 85px 10%;
     text-align: center;
@@ -285,7 +303,7 @@ nav a i {
     line-height: 1.7;
 }
 
-/* Contact Section */
+/* Homepage Contact Section */
 .contact-section {
     padding: 65px 20px;
     text-align: center;
@@ -317,7 +335,173 @@ footer {
     font-size: 13px;
 }
 
-/* Responsive Design */
+/* =====================================
+   STANDALONE ABOUT PAGE
+   Applies only to the separate About page
+===================================== */
+
+.about-section:has(.row.align-items-center) {
+    background: #ffffff;
+    color: #1e293b;
+    text-align: left;
+    padding: 60px 0;
+    min-height: 75vh;
+}
+
+.about-section:has(.row.align-items-center) .container {
+    max-width: 1100px;
+}
+
+.about-section:has(.row.align-items-center) .text-center {
+    text-align: center;
+}
+
+.about-section:has(.row.align-items-center) .lead {
+    color: #475569;
+    font-size: 16px;
+}
+
+.about-section:has(.row.align-items-center) h1 {
+    color: #172554;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.about-section:has(.row.align-items-center) h2,
+.about-section:has(.row.align-items-center) h3 {
+    color: #172554;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.about-section:has(.row.align-items-center) h2 {
+    font-size: 26px;
+}
+
+.about-section:has(.row.align-items-center) h3 {
+    font-size: 22px;
+}
+
+.about-section:has(.row.align-items-center) p,
+.about-section:has(.row.align-items-center) li {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about-section:has(.row.align-items-center) ul {
+    padding-left: 22px;
+}
+
+.about-section:has(.row.align-items-center) li {
+    margin-bottom: 7px;
+}
+
+.about-section:has(.row.align-items-center) .row.align-items-center > div:first-child {
+    background: #f8fbff;
+    border: 1px solid #dbeafe;
+    border-left: 4px solid #2563eb;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.about-section:has(.row.align-items-center) .row.align-items-center > div:last-child {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-top: 4px solid #2563eb;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.08);
+}
+
+.about-section:has(.row.align-items-center) .text-center:last-child {
+    margin-top: 45px;
+    padding: 25px;
+    background: #f8fbff;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+}
+
+/* =====================================
+   STANDALONE CONTACT PAGE
+   Applies only to the separate Contact page
+===================================== */
+
+.contact-section:has(.card) {
+    background: #ffffff;
+    color: #1e293b;
+    text-align: left;
+    padding: 60px 0;
+    min-height: 75vh;
+}
+
+.contact-section:has(.card) .text-center {
+    text-align: center;
+}
+
+.contact-section:has(.card) .lead {
+    color: #475569;
+    font-size: 16px;
+}
+
+.contact-section:has(.card) h1 {
+    color: #172554;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.contact-section:has(.card) .card {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-top: 4px solid #2563eb;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.08);
+    transition: 0.3s ease;
+}
+
+.contact-section:has(.card) .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.13);
+}
+
+.contact-section:has(.card) h3 {
+    color: #172554;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.contact-section:has(.card) h5 {
+    color: #2563eb;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.contact-section:has(.card) p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.contact-section:has(.card) strong {
+    color: #172554;
+    font-weight: 700;
+}
+
+.contact-section:has(.card) hr {
+    border-color: #dbeafe;
+    margin: 22px 0;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
 @media (max-width: 900px) {
     .hero {
         flex-direction: column;
@@ -342,20 +526,29 @@ footer {
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 767px) {
     header {
-        flex-direction: column;
-        gap: 18px;
+        padding: 0 5%;
     }
 
-    nav {
-        gap: 14px;
-        flex-wrap: wrap;
-        justify-content: center;
+    header .navbar-collapse {
+        padding: 12px 0;
+        border-top: 1px solid #e2e8f0;
+        margin-top: 12px;
     }
 
-    nav a {
-        font-size: 12px;
+    header .navbar-nav {
+        align-items: stretch !important;
+        gap: 4px;
+    }
+
+    header .nav-link {
+        padding: 12px 10px;
+        border-radius: 6px;
+    }
+
+    header .nav-link:hover {
+        background: #eff6ff;
     }
 
     .hero {
@@ -377,5 +570,26 @@ footer {
     .illustration-footer {
         flex-direction: column;
     }
-}
 
+    .about-section:has(.row.align-items-center),
+    .contact-section:has(.card) {
+        padding: 40px 0;
+    }
+
+    .about-section:has(.row.align-items-center) h1,
+    .contact-section:has(.card) h1 {
+        font-size: 28px;
+    }
+
+    .about-section:has(.row.align-items-center) h2 {
+        font-size: 23px;
+    }
+
+    .contact-section:has(.card) h3 {
+        font-size: 21px;
+    }
+
+    .contact-section:has(.card) .card {
+        padding: 22px;
+    }
+}
