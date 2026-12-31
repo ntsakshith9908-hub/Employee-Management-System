@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+
+{%block title %}
+Home | Employee Management System
+{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tagline">
+            SMART EMPLOYEE MANAGEMENT
+        </span>
+        <h1>
+            Employee <span>Management</span> System
+        </h1>
+        <p>
+            Manage your employees efficiently and securely.
+            Organize employee information, track records and
+            simplify your workforce management in one place.
+        </p>
+        <div class="buttons">
+            <a href="{{url_for('about')}}" class="btn learn">
+                <i class="fa-solid fa-circle-info"></i>
+                Learn More
+            </a>
+            <a href="{{url_for('login')}}" class="btn start">
+                Get Started
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <div class="illustration-card">
+            <div class="illustration-heading">
+                <i class="fa-solid fa-users"></i>
+                Employee Portal
+            </div>
+            <div class="illustration-main">
+                <i class="fa-solid fa-people-group"></i>
+            </div>
+            <div class="illustration-footer">
+                <div>
+                    <i class="fa-solid fa-user-check"></i>
+                    Employee Records
+                </div>
+                <div>
+                    <i class="fa-solid fa-chart-line"></i>
+                    Easy Management
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+
+
+<!-- About Section -->
+<section class="about-section" id="about">
+
+    <div class="section-heading">
+        <span>ABOUT OUR SYSTEM</span>
+        <h2>Manage Your Workforce Smarter</h2>
+        <p>
+            A simple and efficient platform designed to make
+            employee information management easier.
+        </p>
+    </div>
+
+    <!-- Bootstrap Grid -->
+    <div class="about-content row g-4">
+
+        <div class="col-md-4 col-lg-3">
+            <div class="about-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>Centralized Records</h3>
+                <p>
+                    Store and organize employee information
+                    in one centralized database.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+            <div class="about-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Secure Access</h3>
+                <p>
+                    Protect employee information through
+                    authenticated administrator access.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+            <div class="about-card">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <h3>Easy Management</h3>
+                <p>
+                    Add, view, update and delete employee
+                    records through a simple interface.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- Contact Section -->
+<section class="contact-section" id="contact">
+     <h2>Ready to Get Started?</h2>
+      <p>
+        Simplify your employee management process
+        with our system.
+    </p>
+    <a href="{{url_for('login')}}" class="btn contact-btn">
+        Login to Continue
+        <i class="fa-solid fa-arrow-right"></i>
+    </a>
+</section>
+
+{% endblock %}

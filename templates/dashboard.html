@@ -1,0 +1,165 @@
+
+{% extends "base.html" %}
+
+{% block title %}
+Admin Dashboard | Employee Management System
+{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/dashboard.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="sidebar-heading">
+            <i class="fa-solid fa-users"></i>
+            <span>EMS Admin</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="{{ url_for('dashboard') }}" class="active">
+                <i class="fa-solid fa-gauge-high"></i>
+                Dashboard
+            </a>
+
+            <a href="{{ url_for('add_employee') }}">
+                <i class="fa-solid fa-user-plus"></i>
+                Add Employees
+            </a>
+
+            <a href="{{ url_for('view_employees') }}">
+                <i class="fa-solid fa-users"></i>
+                View Employees
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="{{ url_for('logout') }}">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+    <!-- Dashboard Main Content -->
+    <main class="dashboard-main">
+
+        <!-- Top Header -->
+        <div class="dashboard-header">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Employee Management Overview</p>
+            </div>
+
+            <div class="admin-profile">
+                <i class="fa-solid fa-circle-user"></i>
+                <span>{{ session['username'] }}</span>
+            </div>
+        </div>
+
+        <!-- Welcome Section -->
+        <section class="dashboard-welcome">
+            <div>
+                <h2>Welcome, {{ session['username'] }}!</h2>
+                <p>
+                    Manage your employee records efficiently
+                    from one place.
+                </p>
+            </div>
+
+            <i class="fa-solid fa-building-user welcome-icon"></i>
+        </section>
+
+        <!-- Statistics Cards -->
+        <section class="dashboard-stats">
+
+            <div class="stat-card employees-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div class="stat-info">
+                    <h3>{{ total_employees }}</h3>
+                    <p>Total Employees</p>
+                </div>
+            </div>
+
+            <div class="stat-card departments-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-building"></i>
+                </div>
+
+                <div class="stat-info">
+                    <h3>{{ total_departments }}</h3>
+                    <p>Total Departments</p>
+                </div>
+            </div>
+
+            <div class="stat-card admins-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+
+                <div class="stat-info">
+                    <h3>{{ total_admins }}</h3>
+                    <p>Total Admins</p>
+                </div>
+            </div>
+
+            <div class="stat-card recent-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-user-plus"></i>
+                </div>
+
+                <div class="stat-info">
+                    <h3>{{ recently_added }}</h3>
+                    <p>Recently Added</p>
+                    <small>Last 30 days</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="quick-actions">
+
+            <h3>Quick Actions</h3>
+
+            <div class="action-cards">
+
+                <a href="{{ url_for('add_employee') }}"
+                   class="action-card">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <div>
+                        <h4>Add Employee</h4>
+                        <p>Register a new employee.</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-right action-arrow"></i>
+                </a>
+
+                <a href="{{ url_for('view_employees') }}"
+                   class="action-card">
+                    <i class="fa-solid fa-address-book"></i>
+                    <div>
+                        <h4>View Employees</h4>
+                        <p>Manage existing employee records.</p>
+                    </div>
+                    <i class="fa-solid fa-arrow-right action-arrow"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+{% endblock %}
